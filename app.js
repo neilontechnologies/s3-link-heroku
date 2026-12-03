@@ -60,7 +60,7 @@ app.post('/uploadsalesforcefile', async (req, res) => {
 
     // Get salesforce response
     const migrateSalesforceResult = migrateSalesforce(sf_file_id, aws_access_key, aws_secret_key, aws_session_token, sf_client_id, sf_client_secret, aws_bucket_name, aws_bucket_region, aws_folder_key, aws_file_title, sf_file_size, sf_content_document_id, sf_parent_id, sf_content_document_link_id, sf_namespace, sf_delete_file, sf_create_log, s3_file, aws_kms_key, aws_file_meta_data, sf_instance_url, sf_token, sf_bulk_job_id).catch(error => {
-      console.error('Migration failure:' + error.message || error);
+      console.error('Migration Failure:' + error.message || error);
     });
 
   } catch(error){
